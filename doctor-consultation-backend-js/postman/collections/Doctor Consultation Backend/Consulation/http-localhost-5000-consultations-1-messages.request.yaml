@@ -1,0 +1,13 @@
+$kind: http-request
+name: http://localhost:5000/consultations/1/messages
+description: ""
+url: http://localhost:5000/consultations/1/messages
+method: POST
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: http://localhost:5000/consultations/1/messages
+order: 4091367889583261

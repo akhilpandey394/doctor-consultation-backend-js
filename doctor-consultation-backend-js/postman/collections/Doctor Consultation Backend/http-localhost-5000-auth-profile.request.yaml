@@ -1,0 +1,6 @@
+$kind: http-request
+name: " http://localhost:5000/auth/profile"
+description: ""
+url: " http://localhost:5000/auth/profile"
+method: GET
+order: 4266489093140138

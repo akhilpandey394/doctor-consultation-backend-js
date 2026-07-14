@@ -1,0 +1,13 @@
+$kind: http-request
+name: http://localhost:5000/consultations/1/status
+description: ""
+url: http://localhost:5000/consultations/1/status
+method: PATCH
+body:
+  type: json
+  content: "{\r\n    \"status\": \"ACTIVE\"\r\n}"
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwicm9sZSI6IkRPQ1RPUiIsImlhdCI6MTc4NDAwNjc2NCwiZXhwIjoxNzg0MDkzMTY0fQ.g72l44UTKRFWPx75ERZ8OpO1acZIVP5yn93KpyBa_hg
+order: 4086373228797306

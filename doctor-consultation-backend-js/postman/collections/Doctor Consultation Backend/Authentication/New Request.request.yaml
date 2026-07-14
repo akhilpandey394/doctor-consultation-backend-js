@@ -1,0 +1,20 @@
+$kind: http-request
+name: New Request
+url: http://localhost:5000/auth/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Akhilesh Pandey\",\r
+
+    \    \"email\": \"akhileshpandey394@gmail.com\",\r
+
+    \    \"password\": \"123456\",\r
+
+    \    \"role\": \"PATIENT\"\r
+
+    }\r
+
+    \r\n"
+order: 1784007167329

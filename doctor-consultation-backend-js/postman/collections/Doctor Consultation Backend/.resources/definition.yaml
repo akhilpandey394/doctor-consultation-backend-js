@@ -1,0 +1,13 @@
+$kind: collection
+name: Doctor Consultation Backend
+variables:
+  - key: supabase_service_role_api_key_0947
+    secret: true
+  - key: json_web_token_0q0b
+    secret: true
+  - key: supabase_service_role_api_key_0q0b
+    secret: true
+  - key: supabase_service_role_api_key_0kmq
+    secret: true
+  - key: json_web_token_0kmq
+    secret: true

@@ -1,0 +1,10 @@
+$kind: http-request
+name: http://localhost:5000/doctors
+description: ""
+url: http://localhost:5000/doctors
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6IlBBVElFTlQiLCJpYXQiOjE3ODQwMDQ2MTcsImV4cCI6MTc4NDA5MTAxN30.OS-x2IHpt2mkQ5EJENQVkZ2hnTqLeI8SJq2IwNJ0KBw
+order: 1784007756033
